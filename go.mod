@@ -6,7 +6,7 @@ require golang.org/x/crypto v0.59.0
 
 require (
 	github.com/larstobi/go-multipass v1.3.0
-	github.com/pkg/sftp v1.13.12
+	github.com/pkg/sftp v1.13.13
 )
 
 require (
