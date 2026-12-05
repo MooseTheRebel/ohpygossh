@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.10.4](https://github.com/MooseTheRebel/ohpygossh/compare/ohpygossh-v0.10.3...ohpygossh-v0.10.4) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* bump actions/setup-go from 7.0.0 to 7.1.0 ([#155](https://github.com/MooseTheRebel/ohpygossh/issues/155)) ([cd934fc](https://github.com/MooseTheRebel/ohpygossh/commit/cd934fcd2da0b03187e92e9f5b46022f0723b189))
+* bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.2 ([#147](https://github.com/MooseTheRebel/ohpygossh/issues/147)) ([6879b40](https://github.com/MooseTheRebel/ohpygossh/commit/6879b40a03d5d839d894e596d50e5caa1c5a5806))
+* bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4 ([#157](https://github.com/MooseTheRebel/ohpygossh/issues/157)) ([40c9216](https://github.com/MooseTheRebel/ohpygossh/commit/40c9216eba5d42cb876ff1615a16e6253c4ec953))
+* bump github.com/go-python/gopy from 0.5.1 to 0.6.0 ([#148](https://github.com/MooseTheRebel/ohpygossh/issues/148)) ([cedd7cb](https://github.com/MooseTheRebel/ohpygossh/commit/cedd7cbeb171e5c05462f1d5a11494046b98e6fd))
+* bump github.com/pkg/sftp from 1.13.12 to 1.13.13 ([#156](https://github.com/MooseTheRebel/ohpygossh/issues/156)) ([9bac3de](https://github.com/MooseTheRebel/ohpygossh/commit/9bac3de6ab48783e134389d0c02b8ac102d8a359))
+* bump golang.org/x/tools from 0.52.0 to 0.53.0 ([#154](https://github.com/MooseTheRebel/ohpygossh/issues/154)) ([541270d](https://github.com/MooseTheRebel/ohpygossh/commit/541270d752fc966ffd6db9c2ef135870f0860254))
+
 ## [0.10.3](https://github.com/MooseTheRebel/ohpygossh/compare/ohpygossh-v0.10.2...ohpygossh-v0.10.3) (2026-11-19)
 
 
