@@ -1,8 +1,8 @@
 module gohpygossh
 
-go 1.26.0
+go 1.27.0
 
-require golang.org/x/crypto v0.59.0
+require golang.org/x/crypto v0.62.0
 
 require (
 	github.com/larstobi/go-multipass v1.3.0
@@ -15,11 +15,11 @@ require (
 	github.com/gonuts/flag v0.1.0 // indirect
 	github.com/kr/fs v0.1.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
-	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/telemetry v0.0.0-20261116191925-e77a43154acb // indirect
-	golang.org/x/tools v0.53.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/telemetry v0.0.0-20261221175618-fabedb13fb02 // indirect
+	golang.org/x/tools v0.54.0 // indirect
 )
 
 tool (
