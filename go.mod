@@ -2,15 +2,14 @@ module gohpygossh
 
 go 1.27.0
 
-require golang.org/x/crypto v0.62.0
-
 require (
 	github.com/larstobi/go-multipass v1.3.0
 	github.com/pkg/sftp v1.13.13
+	golang.org/x/crypto v0.62.0
 )
 
 require (
-	github.com/go-python/gopy v0.6.0 // indirect
+	github.com/go-python/gopy v0.6.1 // indirect
 	github.com/gonuts/commander v0.1.0 // indirect
 	github.com/gonuts/flag v0.1.0 // indirect
 	github.com/kr/fs v0.1.0 // indirect
