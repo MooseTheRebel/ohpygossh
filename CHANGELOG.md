@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.5](https://github.com/MooseTheRebel/ohpygossh/compare/ohpygossh-v0.10.4...ohpygossh-v0.10.5) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* bump github.com/go-python/gopy from 0.6.0 to 0.6.1 ([#158](https://github.com/MooseTheRebel/ohpygossh/issues/158)) ([5bb39a3](https://github.com/MooseTheRebel/ohpygossh/commit/5bb39a306049dbb929ed013ff539185bbc7fbf0f))
+
 ## [0.10.4](https://github.com/MooseTheRebel/ohpygossh/compare/ohpygossh-v0.10.3...ohpygossh-v0.10.4) (2026-12-31)
 
 
